@@ -3,7 +3,7 @@ name: Python Dependency Audit
 on:
   workflow_dispatch:
   schedule:
-    - cron: "41 3 * * 1"
+    - cron: "41 3 1 * *"
   pull_request:
     branches: ["main"]
     paths:
